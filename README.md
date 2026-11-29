@@ -56,6 +56,4 @@ se pasa a minúsculas y cualquier otro carácter cuenta como espacio.
 Este es el algoritmo que usa [Library of Babel](https://play.google.com/store/apps/details?id=com.rubik3x3.libraryofbabel.library_of_babel),
 una app en Flutter que publiqué en Google Play.
 
-Página: [libraryofbabel.ux.ar](https://libraryofbabel.ux.ar)
-
-El algoritmo está basado en la explicación de Jonathan Basile.
+Basado en [libraryofbabel.info](https://libraryofbabel.info) de Jonathan Basile.
